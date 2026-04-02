@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Analysis – KLIA2 Case Study</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Internal CSS: Analysis page specific styles -->
+  <style>
+    /* Internal CSS: Page hero */
+    .page-hero {
+      background: linear-gradient(135deg, #0A1628 0%, #1B3160 100%);
+      padding: 140px 0 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-hero h1 { color: #fff; font-size: clamp(2rem,4vw,3rem); }
+    .page-hero p  { color: rgba(255,255,255,0.65); }
+    .ph-blob { position:absolute; border-radius:50%; filter:blur(80px); opacity:0.15; }
+    .ph-b1 { width:400px;height:400px;background:#1E90FF;top:-100px;right:-80px; }
+    .ph-b2 { width:300px;height:300px;background:#FFAA00;bottom:-60px;left:-60px; }
+
+    /* Internal CSS: Analysis card colours */
+    .strength-card  { border-left: 5px solid #1E90FF !important; }
+    .weakness-card  { border-left: 5px solid #FFAA00 !important; }
+    .analysis-badge-s { background:#dbeafe; color:#1e40af; font-size:0.75rem; font-weight:600; padding:4px 12px; border-radius:50px; }
+    .analysis-badge-w { background:#fef3c7; color:#92400e; font-size:0.75rem; font-weight:600; padding:4px 12px; border-radius:50px; }
+
+    /* Internal CSS: Improvement box */
+    .improve-box {
+      background: linear-gradient(135deg, #0A1628, #1B3160);
+      border-radius: 20px;
+      padding: 32px;
+      color: #fff;
+    }
+    .improve-box li { color: rgba(255,255,255,0.85); margin-bottom: 10px; }
+    .improve-box i  { color: #5AB4FF; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="brand-icon"><i class="bi bi-airplane-fill"></i></div>
+        <span style="font-family:'Sora',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;">KLIA<span style="color:#FFAA00;">2</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="analysis.html">Analysis</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a href="index.html" class="btn btn-primary-custom px-4">
+              <i class="bi bi-house me-1"></i> Back to Home
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="ph-blob ph-b1"></div>
+    <div class="ph-blob ph-b2"></div>
+    <div class="container position-relative" style="z-index:2;">
+      <span class="section-badge">Task A</span>
+      <h1 class="mt-3">Website Analysis</h1>
+      <p class="mt-2">Analysis of www.klia2.info — Strengths, Weaknesses &amp; Proposed Improvements</p>
+    </div>
+  </header>
+
+ 
+  <section class="section-pad" style="background:var(--bg-main);">
+    <div class="container">
+
+      <!-- Original Website Screenshot Evidence -->
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-10">
+          <span class="section-badge">Evidence</span>
+          <h2 class="section-title mt-2">Original Website Screenshots</h2>
+          <p class="mt-2" style="color:var(--text-mid);">
+            The following views were evaluated on desktop (1920px), tablet (768px) and mobile (375px)
+            using browser developer tools (Google Chrome DevTools).
+          </p>
+
+          <!-- Bootstrap Grid: screenshot evidence cards — 3 col desktop, 1 col mobile -->
+          <div class="row row-cols-1 row-cols-md-3 g-4 mt-3">
+            <div class="col">
+              <div class="card service-card h-100 text-center p-3">
+                <div style="background:linear-gradient(135deg,#0A1628,#1B3160);border-radius:12px;padding:24px;margin-bottom:12px;">
+                  <i class="bi bi-display" style="font-size:3rem;color:#5AB4FF;"></i>
+                </div>
+                <h6 class="service-card-title">Desktop View (1920×1080)</h6>
+                <p class="service-card-text" style="font-size:0.85rem;">
+                  Navigation visible, layout partially responsive but inconsistent column widths.
+                </p>
+                <span class="analysis-badge-w">Issues Found</span>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card service-card h-100 text-center p-3">
+                <div style="background:linear-gradient(135deg,#122040,#1B3160);border-radius:12px;padding:24px;margin-bottom:12px;">
+                  <i class="bi bi-tablet" style="font-size:3rem;color:#5AB4FF;"></i>
+                </div>
+                <h6 class="service-card-title">Tablet View (768×1024)</h6>
+                <p class="service-card-text" style="font-size:0.85rem;">
+                  Navigation menu overflows. Content blocks not reordering properly on tablet width.
+                </p>
+                <span class="analysis-badge-w">Issues Found</span>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card service-card h-100 text-center p-3">
+                <div style="background:linear-gradient(135deg,#122040,#1B3160);border-radius:12px;padding:24px;margin-bottom:12px;">
+                  <i class="bi bi-phone" style="font-size:3rem;color:#FFD166;"></i>
+                </div>
+                <h6 class="service-card-title">Mobile View (375×812)</h6>
+                <p class="service-card-text" style="font-size:0.85rem;">
+                  Horizontal scroll detected. Text and images overflow container. No hamburger menu.
+                </p>
+                <span class="analysis-badge-w">Critical Issues</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STRENGTHS – minimum 5 (Rubric: identify min 5 strengths) -->
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-10">
+          <span class="section-badge">Strengths</span>
+          <h2 class="section-title mt-2">5 Identified Strengths</h2>
+          <p class="mt-2 mb-4" style="color:var(--text-mid);">Positive aspects of the existing www.klia2.info website:</p>
+
+          <!-- Bootstrap grid: 2-col desktop, 1-col mobile -->
+          <div class="row row-cols-1 row-cols-md-2 g-4">
+
+            <div class="col">
+              <div class="card service-card strength-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-info-circle-fill service-icon"></i></div>
+                  <div>
+                    <span class="analysis-badge-s mb-2 d-inline-block">Strength 1</span>
+                    <h6 class="service-card-title">Comprehensive Flight Information</h6>
+                    <p class="service-card-text">
+                      The website provides detailed real-time flight arrival and departure schedules, airline listings, and terminal gate information. This core functionality is well-structured and directly serves the primary user need of finding flight details quickly.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card strength-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-grid-fill service-icon"></i></div>
+                  <div>
+                    <span class="analysis-badge-s mb-2 d-inline-block">Strength 2</span>
+                    <h6 class="service-card-title">Clear Navigation Structure</h6>
+                    <p class="service-card-text">
+                      The top-level navigation menu clearly labels key sections such as Flights, Shopping, Services and Getting Here. Users can identify the main sections without confusion, making the information architecture relatively logical.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card strength-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-translate service-icon"></i></div>
+                  <div>
+                    <span class="analysis-badge-s mb-2 d-inline-block">Strength 3</span>
+                    <h6 class="service-card-title">Multilingual Support</h6>
+                    <p class="service-card-text">
+                      The website supports both English and Bahasa Malaysia, accommodating a diverse user base including local and international travellers. This improves accessibility and usability for Malaysian users who prefer their native language.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card strength-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-map-fill service-icon"></i></div>
+                  <div>
+                    <span class="analysis-badge-s mb-2 d-inline-block">Strength 4</span>
+                    <h6 class="service-card-title">Useful Contact &amp; Location Info</h6>
+                    <p class="service-card-text">
+                      Key contact details, addresses, and location maps are clearly provided. Users can find the terminal address, hotline numbers and transport options with minimal effort, which is critical for a first-time traveller.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card strength-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-bag-fill service-icon"></i></div>
+                  <div>
+                    <span class="analysis-badge-s mb-2 d-inline-block">Strength 5</span>
+                    <h6 class="service-card-title">Wide Range of Services Listed</h6>
+                    <p class="service-card-text">
+                      The website covers a broad range of airport facilities including shopping, dining, transport, parking and lost &amp; found. This completeness ensures that travellers can find all the information needed for their airport visit in one place.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- WEAKNESSES – minimum 5 (Rubric: identify min 5 weaknesses) -->
+      <div class="row justify-content-center mb-4 mt-5">
+        <div class="col-lg-10">
+          <span class="section-badge">Weaknesses</span>
+          <h2 class="section-title mt-2">5 Identified Weaknesses</h2>
+          <p class="mt-2 mb-4" style="color:var(--text-mid);">Issues relating to HTML structure, CSS styling and responsiveness:</p>
+
+          <div class="row row-cols-1 row-cols-md-2 g-4">
+
+            <div class="col">
+              <div class="card service-card weakness-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-phone-landscape service-icon" style="color:#FFAA00;"></i></div>
+                  <div>
+                    <span class="analysis-badge-w mb-2 d-inline-block">Weakness 1 — Responsiveness</span>
+                    <h6 class="service-card-title">Poor Mobile Responsiveness</h6>
+                    <p class="service-card-text">
+                      When viewed on a mobile screen (375px width), the layout causes horizontal scrolling due to fixed-width elements. Images and content blocks overflow the viewport. The navigation bar does not collapse into a hamburger menu, making it unusable on small screens. This indicates missing Bootstrap responsive grid classes and media queries.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card weakness-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-layout-text-window service-icon" style="color:#FFAA00;"></i></div>
+                  <div>
+                    <span class="analysis-badge-w mb-2 d-inline-block">Weakness 2 — HTML Structure</span>
+                    <h6 class="service-card-title">Inconsistent HTML Semantic Structure</h6>
+                    <p class="service-card-text">
+                      The website uses &lt;div&gt; elements heavily without proper semantic HTML5 tags such as &lt;header&gt;, &lt;nav&gt;, &lt;section&gt;, &lt;article&gt; and &lt;footer&gt;. This reduces code readability, makes it harder to maintain, and negatively affects SEO performance and screen reader accessibility.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card weakness-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-palette service-icon" style="color:#FFAA00;"></i></div>
+                  <div>
+                    <span class="analysis-badge-w mb-2 d-inline-block">Weakness 3 — CSS Styling</span>
+                    <h6 class="service-card-title">Inconsistent Visual Design &amp; Colour Usage</h6>
+                    <p class="service-card-text">
+                      The website does not follow a clear colour theory framework. Multiple conflicting colour schemes appear across different pages without a consistent palette. Typography is inconsistent — font sizes, weights and line heights vary between sections, reducing professionalism and visual hierarchy clarity.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card weakness-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-grid service-icon" style="color:#FFAA00;"></i></div>
+                  <div>
+                    <span class="analysis-badge-w mb-2 d-inline-block">Weakness 4 — Layout / Bootstrap</span>
+                    <h6 class="service-card-title">No Structured Grid System</h6>
+                    <p class="service-card-text">
+                      The layout relies on manual CSS floats and absolute positioning instead of a structured grid system. Content blocks are not properly aligned and appear misaligned at different viewport sizes. Implementing Bootstrap's container, row and column system would resolve alignment inconsistencies across all breakpoints.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card service-card weakness-card h-100 p-4">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-image service-icon" style="color:#FFAA00;"></i></div>
+                  <div>
+                    <span class="analysis-badge-w mb-2 d-inline-block">Weakness 5 — Responsiveness</span>
+                    <h6 class="service-card-title">Images Not Optimised for Responsive Layouts</h6>
+                    <p class="service-card-text">
+                      Images on the homepage use fixed pixel widths and heights without the img-fluid class or max-width:100% CSS property. On smaller screens, images overflow their containers and break the layout. Alt attributes are missing on several images, which is both an accessibility issue and an HTML best practice violation.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- PROPOSED IMPROVEMENTS (Rubric: propose improvements) -->
+      <div class="row justify-content-center mt-5">
+        <div class="col-lg-10">
+          <span class="section-badge">Proposed Improvements</span>
+          <h2 class="section-title mt-2">Our Redesign Solutions</h2>
+          <p class="mt-2 mb-4" style="color:var(--text-mid);">
+            Based on the analysis above, the following improvements have been implemented in this prototype:
+          </p>
+          <div class="improve-box">
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+              <div class="col">
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>Bootstrap 5 grid system</strong> — container, row, col-lg-* / col-md-* / col-12 for all layouts</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>Semantic HTML5</strong> — replaced &lt;div&gt; with &lt;header&gt;, &lt;nav&gt;, &lt;section&gt;, &lt;footer&gt;</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>Responsive navbar</strong> — Bootstrap navbar-toggler collapses on mobile</li>
+                </ul>
+              </div>
+              <div class="col">
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>Colour theory palette</strong> — triadic: Navy #0A1628, Sky Blue #1E90FF, Amber #FFAA00</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>img-fluid on all images</strong> — all &lt;img&gt; tags include class="img-fluid" and alt="" attributes</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>3 CSS methods</strong> — external (style.css), internal (&lt;style&gt;), inline (style="...")</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5 py-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand d-flex align-items-center gap-2 mb-3">
+            <div class="brand-icon"><i class="bi bi-airplane-fill"></i></div>
+            <span class="brand-text">KLIA<span class="brand-2">2</span></span>
+          </div>
+          <p class="footer-desc">DFK20013 Web Design Technology — Case Study</p>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Pages</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="analysis.html">Analysis</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Contact</h6>
+          <ul class="footer-contact">
+            <li><i class="bi bi-telephone-fill"></i><span>+603-8777 8888</span></li>
+            <li><i class="bi bi-envelope-fill"></i><span>info@klia2.info</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0 text-center">© 2025 KLIA2. All rights reserved. | DFK20013 Web Design Technology</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+</body>
+</html>

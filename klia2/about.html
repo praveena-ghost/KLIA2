@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – KLIA2 Case Study</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Internal CSS: subpage hero -->
+  <style>
+    .page-hero { background: linear-gradient(135deg,#0A1628 0%,#1B3160 100%); padding:140px 0 80px; text-align:center; position:relative; overflow:hidden; }
+    .page-hero h1 { color:#fff; font-size:clamp(2rem,4vw,3rem); }
+    .page-hero p  { color:rgba(255,255,255,0.65); }
+    .ph-blob { position:absolute;border-radius:50%;filter:blur(80px);opacity:0.15; }
+    .ph-b1 { width:400px;height:400px;background:#1E90FF;top:-100px;right:-80px; }
+    .ph-b2 { width:300px;height:300px;background:#FFAA00;bottom:-60px;left:-60px; }
+    /* Internal CSS: group member card */
+    .member-card { background:#fff; border:1px solid var(--border); border-radius:16px; padding:24px; text-align:center; box-shadow:var(--shadow-card); }
+    .member-avatar { width:70px; height:70px; background:linear-gradient(135deg,#1E90FF,#FFAA00); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-size:1.8rem; color:#fff; }
+    .member-name { font-family:'Sora',sans-serif; font-weight:700; color:var(--navy); font-size:1rem; margin-bottom:4px; }
+    .member-reg  { font-size:0.82rem; color:var(--text-light); }
+    .member-role { font-size:0.8rem; color:var(--sky); font-weight:600; margin-top:6px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="brand-icon"><i class="bi bi-airplane-fill"></i></div>
+        <span style="font-family:'Sora',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;">KLIA<span style="color:#FFAA00;">2</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="analysis.html">Analysis</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a href="index.html" class="btn btn-primary-custom px-4">
+              <i class="bi bi-house me-1"></i> Back to Home
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="ph-blob ph-b1"></div>
+    <div class="ph-blob ph-b2"></div>
+    <div class="container position-relative" style="z-index:2;">
+      <span class="section-badge">About This Project</span>
+      <h1 class="mt-3">About KLIA2 &amp; Our Team</h1>
+      <p class="mt-2">DFK20013 Web Design Technology — Case Study Submission</p>
+    </div>
+  </header>
+
+  <!-- ABOUT KLIA2 -->
+  <section class="section-pad" style="background:var(--bg-main);">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <span class="section-badge">About KLIA2</span>
+          <h2 class="section-title mt-2">A Terminal Built for Everyone</h2>
+          <p class="mt-3 about-text">
+            KLIA2 opened on 2 May 2014 as the world's largest dedicated low-cost carrier terminal.
+            Designed to handle up to 45 million passengers annually, it has become a central hub for
+            affordable travel across Asia Pacific.
+          </p>
+          <p class="mt-3 about-text">
+            The integrated terminal complex houses a full shopping mall (Gateway@klia2), a transit hotel,
+            and seamless rail connectivity — making travel both affordable and comfortable.
+          </p>
+          <!-- Inline CSS: margin-top directly on paragraph (Task D: inline CSS) -->
+          <p class="mt-3 about-text" style="font-size:0.95rem; color:var(--text-light); font-style:italic;">
+            Selected from the Politeknik DFK20013 Case Study website list — www.klia2.info
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <!-- Bootstrap card grid for key facts -->
+          <div class="row row-cols-2 g-3">
+            <div class="col">
+              <div class="card service-card h-100 text-center p-3">
+                <div class="card-body">
+                  <div class="stat-number" style="color:var(--sky);font-size:2rem;">258K</div>
+                  <p class="service-card-text mt-1">m² Floor Space</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card service-card h-100 text-center p-3">
+                <div class="card-body">
+                  <div class="stat-number" style="color:var(--amber);font-size:2rem;">45M</div>
+                  <p class="service-card-text mt-1">Passenger Capacity/yr</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card service-card h-100 text-center p-3">
+                <div class="card-body">
+                  <div class="stat-number" style="color:var(--sky);font-size:2rem;">200+</div>
+                  <p class="service-card-text mt-1">Retail &amp; F&amp;B Outlets</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card service-card h-100 text-center p-3">
+                <div class="card-body">
+                  <div class="stat-number" style="color:var(--amber);font-size:2rem;">2014</div>
+                  <p class="service-card-text mt-1">Year Opened</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section-pad" style="background:#e8eef8;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <span class="section-badge">Design Decisions</span>
+          <h2 class="section-title mt-2">Colour Theory Applied</h2>
+          <p class="mt-3 about-text">
+            Our redesign uses a <strong>triadic colour scheme</strong> — three colours evenly spaced on the
+            colour wheel — to create a visually balanced, professional and modern interface.
+          </p>
+          <div class="row row-cols-1 row-cols-md-3 g-4 mt-3">
+            <div class="col">
+              <div class="card service-card h-100 p-4 text-center">
+                <div style="width:60px;height:60px;background:#0A1628;border-radius:50%;margin:0 auto 12px;"></div>
+                <h6 class="service-card-title">Primary — Navy #0A1628</h6>
+                <p class="service-card-text">Used for backgrounds, navbar and footer. Conveys trust, authority and professionalism — ideal for an airport institution.</p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card service-card h-100 p-4 text-center">
+                <div style="width:60px;height:60px;background:#1E90FF;border-radius:50%;margin:0 auto 12px;"></div>
+                <h6 class="service-card-title">Accent — Sky Blue #1E90FF</h6>
+                <p class="service-card-text">Used for interactive elements, icons and buttons. Blue symbolises sky and flight, and guides users to take action on the interface.</p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card service-card h-100 p-4 text-center">
+                <div style="width:60px;height:60px;background:#FFAA00;border-radius:50%;margin:0 auto 12px;"></div>
+                <h6 class="service-card-title">Highlight — Amber #FFAA00</h6>
+                <p class="service-card-text">Used for the brand "2" in KLIA2, CTA highlights and badges. Amber creates urgency and draws attention to key information.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!--group members name -->
+  <section class="section-pad" style="background:var(--bg-main);">
+    <div class="container">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-7 text-center">
+          <span class="section-badge">Our Team</span>
+          <h2 class="section-title mt-2">Group Members</h2>
+          <p class="section-subtitle mt-2">DIT 4D — DFK20013 Web Design Technology — Session 2 2025/2026</p>
+        </div>
+      </div>
+      
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 justify-content-center">
+        <div class="col">
+          <div class="member-card">
+            <div class="member-avatar"><i class="bi bi-person-fill"></i></div>
+            <div class="member-name">[ PRAVINA SANGERESWAREN ]</div>
+            <div class="member-reg">Reg. No: 10DIT24F1505</div>
+            <div class="member-role">CSS / DESIGN / HTML / BOOTSTRAP </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="member-card">
+            <div class="member-avatar"><i class="bi bi-person-fill"></i></div>
+            <div class="member-name">[ THURGASWARY A/P ANANDHAN  ]</div>
+            <div class="member-reg">Reg. No: 10DIT24F1502</div>
+            <div class="member-role">ANALYSIS / REPORT / </div>
+          </div>
+        </div>
+
+       
+  </section>
+
+  <!-- GROUP REFLECTION  -->
+  <section class="section-pad" style="background:var(--navy);">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9 text-center">
+          <span class="section-badge">Conclusion</span>
+          <h2 class="mt-2" style="color:#fff;">Group Reflection</h2>
+          <p class="mt-4" style="color:rgba(255,255,255,0.75);font-size:1rem;line-height:1.85;text-align:left;">
+            Through this case study on www.klia2.info, our group gained valuable hands-on experience in
+            evaluating a real Malaysian website and identifying practical web design problems. We learned how
+            to recognise issues related to poor mobile responsiveness, inconsistent HTML structure, and the
+            absence of a structured grid system.
+          </p>
+          <p class="mt-3" style="color:rgba(255,255,255,0.75);font-size:1rem;line-height:1.85;text-align:left;">
+            In developing the redesigned prototype, we applied Bootstrap 5's grid system (container, row and col
+            classes) to create a fully responsive layout that adapts correctly across desktop, tablet and mobile
+            viewports. We practised writing semantic HTML5 with proper &lt;header&gt;, &lt;nav&gt;, &lt;section&gt;
+            and &lt;footer&gt; tags, and demonstrated all three CSS methods — external, internal and inline — with
+            clear comments for readability.
+          </p>
+          <p class="mt-3" style="color:rgba(255,255,255,0.75);font-size:1rem;line-height:1.85;text-align:left;">
+            Working in a group taught us the importance of communication, task delegation and consistent coding
+            conventions. Each member contributed to a different part of the project — from analysis to HTML
+            implementation, CSS styling, and responsive testing. This mirrors the real-world workflow of a junior
+            web development team. Overall, this case study deepened our understanding of modern web development
+            principles and strengthened our ability to apply Bootstrap, HTML and CSS in a professional context.
+          </p>
+          <a href="index.html" class="btn btn-hero-primary mt-4">
+            View Homepage <i class="bi bi-house ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5 py-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand d-flex align-items-center gap-2 mb-3">
+            <div class="brand-icon"><i class="bi bi-airplane-fill"></i></div>
+            <span class="brand-text">KLIA<span class="brand-2">2</span></span>
+          </div>
+          <p class="footer-desc">DFK20013 Web Design Technology — Case Study</p>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Pages</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="analysis.html">Analysis</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Contact</h6>
+          <ul class="footer-contact">
+            <li><i class="bi bi-telephone-fill"></i><span>+603-8777 8888</span></li>
+            <li><i class="bi bi-envelope-fill"></i><span>info@klia2.info</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0 text-center">© 2025 KLIA2. All rights reserved. | DFK20013 Web Design Technology</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+</body>
+</html>

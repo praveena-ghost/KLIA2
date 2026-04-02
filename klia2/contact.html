@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – KLIA2</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Internal CSS: page hero + form styles -->
+  <style>
+    .page-hero { background:linear-gradient(135deg,#0A1628 0%,#1B3160 100%); padding:140px 0 80px; text-align:center; position:relative; overflow:hidden; }
+    .page-hero h1 { color:#fff; font-size:clamp(2rem,4vw,3rem); }
+    .page-hero p  { color:rgba(255,255,255,0.65); }
+    .ph-blob { position:absolute;border-radius:50%;filter:blur(80px);opacity:0.15; }
+    .ph-b1 { width:400px;height:400px;background:#1E90FF;top:-100px;right:-80px; }
+    .ph-b2 { width:300px;height:300px;background:#FFAA00;bottom:-60px;left:-60px; }
+    /* Internal CSS: form field overrides */
+    .contact-form .form-label {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .contact-form .form-control {
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 0.93rem;
+      color: var(--text-dark);
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .contact-form .form-control:focus {
+      border-color: var(--sky);
+      box-shadow: 0 0 0 3px rgba(30,144,255,0.12);
+      outline: none;
+    }
+    .contact-form textarea { resize:vertical; min-height:130px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="brand-icon"><i class="bi bi-airplane-fill"></i></div>
+        <span style="font-family:'Sora',sans-serif;font-size:1.4rem;font-weight:800;color:#fff;">KLIA<span style="color:#FFAA00;">2</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="analysis.html">Analysis</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a href="index.html" class="btn btn-primary-custom px-4">
+              <i class="bi bi-house me-1"></i> Back to Home
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="ph-blob ph-b1"></div>
+    <div class="ph-blob ph-b2"></div>
+    <div class="container position-relative" style="z-index:2;">
+      <span class="section-badge">Get In Touch</span>
+      <h1 class="mt-3">Contact Us</h1>
+      <p class="mt-2">We're here to help with any enquiry about KLIA2</p>
+    </div>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section class="section-pad" style="background:var(--bg-main);">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Contact Form (col-lg-7) -->
+        <div class="col-lg-7">
+          <span class="section-badge">Send a Message</span>
+          <h2 class="section-title mt-2">How Can We Help?</h2>
+          <!-- Inline CSS: margin-bottom on paragraph (Task D: inline CSS) -->
+          <p class="mt-2" style="color:var(--text-mid); margin-bottom:28px;">
+            Fill in the form below and our team will respond within 24 hours.
+          </p>
+
+          <!-- Bootstrap Form Component (Task E) -->
+          <form class="contact-form" id="contactForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label" for="firstName">First Name</label>
+                <input type="text" class="form-control" id="firstName" placeholder="Ahmad" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="lastName">Last Name</label>
+                <input type="text" class="form-control" id="lastName" placeholder="Razali" required />
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="emailAddr">Email Address</label>
+                <!-- Bootstrap input-group component -->
+                <div class="input-group">
+                  <span class="input-group-text" style="border-radius:12px 0 0 12px; border:1.5px solid var(--border);">
+                    <i class="bi bi-envelope" style="color:var(--sky);"></i>
+                  </span>
+                  <input type="email" class="form-control" id="emailAddr" placeholder="ahmad@email.com" required
+                    style="border-radius:0 12px 12px 0;" />
+                </div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="subject">Subject</label>
+                <!-- Bootstrap select component -->
+                <select class="form-control" id="subject">
+                  <option value="">Select a topic...</option>
+                  <option>Flight Enquiry</option>
+                  <option>Lost Baggage</option>
+                  <option>Transport &amp; Parking</option>
+                  <option>Shopping &amp; Dining</option>
+                  <option>General Enquiry</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-control" id="message" placeholder="Describe your enquiry in detail..."></textarea>
+              </div>
+              <div class="col-12 mt-2">
+                <!-- Bootstrap Button -->
+                <button type="submit" class="btn btn-primary-custom w-100 py-3">
+                  <i class="bi bi-send me-2"></i> Send Message
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Contact Info Cards (col-lg-5) -->
+        <div class="col-lg-5">
+          <span class="section-badge">Our Details</span>
+          <h2 class="section-title mt-2">Find Us</h2>
+          <div class="d-flex flex-column gap-3 mt-4">
+            <div class="card service-card">
+              <div class="card-body p-4 d-flex align-items-start gap-3">
+                <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-geo-alt-fill service-icon"></i></div>
+                <div>
+                  <h6 class="service-card-title mb-1">Address</h6>
+                  <p class="service-card-text mb-0">Jalan KLIA 2/1, 64000 KLIA, Sepang, Selangor Darul Ehsan, Malaysia</p>
+                </div>
+              </div>
+            </div>
+            <div class="card service-card">
+              <div class="card-body p-4 d-flex align-items-start gap-3">
+                <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-telephone-fill service-icon"></i></div>
+                <div>
+                  <h6 class="service-card-title mb-1">Phone</h6>
+                  <p class="service-card-text mb-0">+603-8777 8888</p>
+                  <p class="service-card-text mb-0">Operating Hours: 24/7</p>
+                </div>
+              </div>
+            </div>
+            <div class="card service-card">
+              <div class="card-body p-4 d-flex align-items-start gap-3">
+                <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-envelope-fill service-icon"></i></div>
+                <div>
+                  <h6 class="service-card-title mb-1">Email</h6>
+                  <p class="service-card-text mb-0">info@klia2.info</p>
+                  <p class="service-card-text mb-0">Response within 24 hours</p>
+                </div>
+              </div>
+            </div>
+            <div class="card service-card">
+              <div class="card-body p-4 d-flex align-items-start gap-3">
+                <div class="service-icon-wrap flex-shrink-0"><i class="bi bi-train-front-fill service-icon"></i></div>
+                <div>
+                  <h6 class="service-card-title mb-1">Getting Here</h6>
+                  <p class="service-card-text mb-0">KLIA Ekspres from KL Sentral — 28 minutes</p>
+                  <p class="service-card-text mb-0">Highway: ELITE / KLIA Highway</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5 py-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand d-flex align-items-center gap-2 mb-3">
+            <div class="brand-icon"><i class="bi bi-airplane-fill"></i></div>
+            <span class="brand-text">KLIA<span class="brand-2">2</span></span>
+          </div>
+          <p class="footer-desc">DFK20013 Web Design Technology — Case Study</p>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <h6 class="footer-heading">Pages</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="analysis.html">Analysis</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Contact</h6>
+          <ul class="footer-contact">
+            <li><i class="bi bi-telephone-fill"></i><span>+603-8777 8888</span></li>
+            <li><i class="bi bi-envelope-fill"></i><span>info@klia2.info</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0 text-center">© 2025 KLIA2. All rights reserved. | DFK20013 Web Design Technology</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 50);
+    });
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! Your message has been sent. We will respond within 24 hours.');
+    });
+  </script>
+</body>
+</html>
